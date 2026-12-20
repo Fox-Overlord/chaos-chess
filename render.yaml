@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: chaos-chess-online
+    runtime: python
+    plan: free
+    buildCommand: echo 'No dependencies required'
+    startCommand: python chaos_server.py
